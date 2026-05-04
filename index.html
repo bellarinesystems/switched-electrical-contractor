@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Trusted Ballarat electricians with 30+ years' experience. Domestic, commercial, rewires, air con & new builds across Mount Clear and regional Victoria.">
+<title>Switched Electrical Contractor | Ballarat's Trusted Sparkies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root {
+    --yellow: #FFD60A;
+    --yellow-soft: #FFF4B8;
+    --yellow-tint: #FFFBE6;
+    --charcoal: #1A1A1F;
+    --charcoal-soft: #2C2C33;
+    --grey: #5A5A65;
+    --light: #F6F6F4;
+    --white: #FFFFFF;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--charcoal);
+    line-height: 1.65;
+    overflow-x: hidden;
+    background: var(--white);
+  }
+  h1,h2,h3,h4 { font-family: 'Raleway', sans-serif; font-weight: 800; line-height: 1.15; color: var(--charcoal); }
+  a { text-decoration: none; color: inherit; }
+  img { max-width: 100%; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  /* NAV */
+  .navbar {
+    position: sticky; top: 0; z-index: 1000;
+    background: var(--charcoal);
+    color: var(--white);
+    border-bottom: 3px solid var(--yellow);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 24px; max-width: 1300px; margin: 0 auto;
+  }
+  .logo {
+    font-family: 'Raleway', sans-serif; font-weight: 900;
+    font-size: 1.35rem; letter-spacing: -0.02em;
+    display: flex; align-items: center; gap: 10px;
+    color: var(--white);
+  }
+  .logo-mark {
+    width: 38px; height: 38px; background: var(--yellow);
+    display: grid; place-items: center; color: var(--charcoal);
+    transform: rotate(-8deg); border-radius: 8px;
+    font-size: 1.1rem;
+  }
+  .logo span { color: var(--yellow); }
+  .nav-links { display: flex; gap: 32px; align-items: center; list-style: none; }
+  .nav-links a {
+    font-weight: 600; font-size: 0.95rem;
+    color: var(--white); transition: color 0.2s;
+    position: relative;
+  }
+  .nav-links a:hover { color: var(--yellow); }
+  .nav-cta {
+    background: var(--yellow); color: var(--charcoal) !important;
+    padding: 12px 22px; border-radius: 6px; font-weight: 700;
+  }
+  .nav-cta:hover { background: var(--white); }
+  .hamburger {
+    display: none; background: none; border: none;
+    color: var(--white); font-size: 1.5rem; cursor: pointer;
+    width: 48px; height: 48px;
+  }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    background:
+      linear-gradient(135deg, var(--charcoal) 0%, var(--charcoal-soft) 100%);
+    color: var(--white);
+    padding: 100px 0 120px;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(var(--yellow) 1px, transparent 1px),
+      linear-gradient(90deg, var(--yellow) 1px, transparent 1px);
+    background-size: 60px 60px;
+    opacity: 0.06;
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; top: -120px; right: -120px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, var(--yellow) 0%, transparent 70%);
+    opacity: 0.15;
+    pointer-events: none;
+  }
+  .hero-grid {
+    position: relative; z-index: 2;
+    display: grid; grid-template-columns: 1.4fr 1fr;
+    gap: 60px; align-items: center;
+  }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(255, 214, 10, 0.12);
+    border: 1px solid var(--yellow);
+    color: var(--yellow);
+    padding: 8px 18px; border-radius: 30px;
+    font-size: 0.85rem; font-weight: 600;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    color: var(--white);
+    font-size: clamp(2.1rem, 5vw, 3.7rem);
+    margin-bottom: 24px;
+  }
+  .hero h1 em {
+    color: var(--yellow); font-style: normal;
+    background: linear-gradient(transparent 65%, rgba(255,214,10,0.25) 65%);
+  }
+  .hero p.lede {
+    font-size: 1.1rem; max-width: 580px; margin-bottom: 36px;
+    color: #d8d8dc;
+  }
+  .btn-row { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 16px 28px; border-radius: 6px;
+    font-weight: 700; font-size: 1rem;
+    transition: all 0.25s ease;
+    cursor: pointer; border: none;
+    min-height: 52px;
+  }
+  .btn-primary {
+    background: var(--yellow); color: var(--charcoal);
+  }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(255,214,10,0.3); }
+  .btn-outline {
+    background: transparent; color: var(--white);
+    border: 2px solid var(--white);
+  }
+  .btn-outline:hover { background: var(--white); color: var(--charcoal); }
+
+  /* Hero visual */
+  .hero-visual {
+    position: relative; height: 380px;
+  }
+  .hero-card {
+    position: absolute; background: var(--white);
+    color: var(--charcoal); padding: 22px 26px;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  }
+  .hero-card.c1 {
+    top: 20px; left: 0; min-width: 240px;
+    border-left: 5px solid var(--yellow);
+  }
+  .hero-card.c2 {
+    bottom: 30px; right: 0; min-width: 220px;
+    background: var(--yellow);
+  }
+  .hero-card.c3 {
+    top: 50%; left: 30%; transform: translateY(-50%);
+    background: var(--charcoal-soft); color: var(--white);
+    border: 1px solid #444;
+    min-width: 200px;
+  }
+  .hero-card .num { font-family: 'Raleway', sans-serif; font-weight: 900; font-size: 2rem; color: var(--charcoal); }
+  .hero-card.c3 .num { color: var(--yellow); }
+  .hero-card .lbl { font-size: 0.85rem; font-weight: 600; color: var(--grey); text-transform: uppercase; letter-spacing: 0.05em; }
+  .hero-card.c3 .lbl { color: #aaa; }
+  .hero-card .ico { font-size: 1.5rem; margin-bottom: 8px; display: block; }
+  .hero-card.c1 .ico { color: var(--yellow); }
+  .hero-card.c3 .ico { color: var(--yellow); }
+
+  /* SECTION */
+  section { padding: 100px 0; }
+  .section-tint { background: var(--yellow-tint); }
+  .section-light { background: var(--light); }
+  .eyebrow {
+    display: inline-block; font-size: 0.8rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.15em;
+    color: var(--charcoal); padding: 6px 14px;
+    background: var(--yellow); border-radius: 4px;
+    margin-bottom: 18px;
+  }
+  .section-head { margin-bottom: 60px; max-width: 720px; }
+  .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+  .section-head h2 { font-size: clamp(1.8rem, 3.5vw, 2.7rem); margin-bottom: 16px; }
+  .section-head p { font-size: 1.05rem; color: var(--grey); }
+
+  /* ABOUT */
+  .about-grid {
+    display: grid; grid-template-columns: 1.2fr 1fr;
+    gap: 70px; align-items: center;
+  }
+  .about-text p { margin-bottom: 18px; color: #3a3a40; }
+  .stats {
+    display: grid; gap: 20px;
+  }
+  .stat-card {
+    background: var(--white);
+    border-radius: 14px; padding: 30px 32px;
+    border: 1px solid #ececec;
+    display: flex; align-items: center; gap: 24px;
+    transition: transform 0.3s ease;
+    position: relative; overflow: hidden;
+  }
+  .stat-card::before {
+    content: ''; position: absolute; top: 0; left: 0;
+    width: 6px; height: 100%; background: var(--yellow);
+  }
+  .stat-card:hover { transform: translateX(6px); }
+  .stat-card .stat-num {
+    font-family: 'Raleway', sans-serif; font-weight: 900;
+    font-size: 3rem; color: var(--charcoal); line-height: 1;
+  }
+  .stat-card .stat-label {
+    font-weight: 600; color: var(--grey); font-size: 0.95rem;
+    text-transform: uppercase; letter-spacing: 0.05em;
+  }
+
+  /* SERVICES */
+  .services-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px;
+  }
+  .service-card {
+    background: var(--white); padding: 36px 30px;
+    border-radius: 12px; border: 1px solid #eee;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  .service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(26,26,31,0.12);
+    border-color: var(--yellow);
+  }
+  .service-icon {
+    width: 60px; height: 60px;
+    background: var(--charcoal); color: var(--yellow);
+    display: grid; place-items: center;
+    border-radius: 10px; font-size: 1.5rem;
+    margin-bottom: 22px;
+    transition: all 0.3s ease;
+  }
+  .service-card:hover .service-icon {
+    background: var(--yellow); color: var(--charcoal);
+    transform: rotate(-8deg);
+  }
+  .service-card h3 { font-size: 1.25rem; margin-bottom: 12px; }
+  .service-card p { color: var(--grey); font-size: 0.95rem; }
+
+  /* WHY */
+  .why-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px;
+  }
+  .why-item {
+    background: var(--white); padding: 40px 36px;
+    border-radius: 14px;
+    display: flex; gap: 24px;
+    border-bottom: 4px solid var(--yellow);
+    transition: transform 0.3s ease;
+  }
+  .why-item:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+  .why-icon {
+    flex-shrink: 0;
+    width: 64px; height: 64px;
+    background: var(--yellow-soft);
+    color: var(--charcoal);
+    display: grid; place-items: center;
+    border-radius: 50%; font-size: 1.4rem;
+  }
+  .why-item h3 { font-size: 1.2rem; margin-bottom: 10px; }
+  .why-item p { color: var(--grey); font-size: 0.95rem; }
+
+  /* PROCESS */
+  .process-wrap { position: relative; }
+  .process-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px;
+    position: relative;
+  }
+  .process-grid::before {
+    content: '';
+    position: absolute; top: 35px; left: 10%; right: 10%; height: 3px;
+    background: repeating-linear-gradient(to right, var(--yellow) 0 12px, transparent 12px 22px);
+    z-index: 0;
+  }
+  .process-step { position: relative; text-align: center; z-index: 1; }
+  .step-num {
+    width: 70px; height: 70px;
+    background: var(--charcoal); color: var(--yellow);
+    border: 4px solid var(--yellow-tint);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    font-family: 'Raleway', sans-serif; font-weight: 900;
+    font-size: 1.6rem;
+    margin: 0 auto 22px;
+    box-shadow: 0 8px 24px rgba(26,26,31,0.18);
+  }
+  .process-step h3 { font-size: 1.15rem; margin-bottom: 10px; }
+  .process-step p { font-size: 0.93rem; color: var(--grey); }
+
+  /* TESTIMONIALS */
+  .testimonials {
+    background: var(--charcoal); color: var(--white);
+    position: relative; overflow: hidden;
+  }
+  .testimonials::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: radial-gradient(circle at 20% 50%, rgba(255,214,10,0.08) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 80%, rgba(255,214,10,0.06) 0%, transparent 50%);
+  }
+  .testimonials .section-head h2 { color: var(--white); }
+  .testimonials .eyebrow { background: var(--yellow); color: var(--charcoal); }
+  .test-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px;
+    position: relative;
+  }
+  .test-card {
+    background: var(--charcoal-soft);
+    padding: 36px 30px; border-radius: 14px;
+    border: 1px solid #38383f;
+    position: relative;
+  }
+  .test-card .quote-mark {
+    font-size: 3rem; color: var(--yellow);
+    line-height: 0.5; margin-bottom: 14px;
+    font-family: 'Raleway', sans-serif;
+  }
+  .stars { color: var(--yellow); margin-bottom: 14px; font-size: 0.95rem; letter-spacing: 2px; }
+  .test-card p { color: #d4d4d8; margin-bottom: 22px; font-size: 0.95rem; font-style: italic; }
+  .test-card .name {
+    font-weight: 700; color: var(--yellow);
+    font-family: 'Raleway', sans-serif;
+  }
+
+  /* FAQ */
+  .faq-list { max-width: 820px; margin: 0 auto; }
+  .faq-item {
+    background: var(--white);
+    border-radius: 10px; margin-bottom: 14px;
+    border: 1px solid #ececec;
+    overflow: hidden;
+    transition: all 0.25s;
+  }
+  .faq-item.open { border-color: var(--yellow); box-shadow: 0 8px 30px rgba(0,0,0,0.06); }
+  .faq-q {
+    width: 100%; background: none; border: none;
+    padding: 22px 26px;
+    display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    font-family: 'Raleway', sans-serif; font-weight: 700;
+    font-size: 1.05rem; text-align: left; cursor: pointer;
+    color: var(--charcoal);
+  }
+  .faq-q .ic {
+    width: 32px; height: 32px; flex-shrink: 0;
+    background: var(--yellow-tint); color: var(--charcoal);
+    border-radius: 50%; display: grid; place-items: center;
+    transition: transform 0.3s;
+    font-size: 0.85rem;
+  }
+  .faq-item.open .faq-q .ic { transform: rotate(45deg); background: var(--yellow); }
+  .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+  .faq-a-inner { padding: 0 26px 24px; color: var(--grey); }
+
+  /* HOURS / LOCATION */
+  .loc-grid {
+    display: grid; grid-template-columns: 1fr 1.2fr; gap: 50px;
+  }
+  .hours-card {
+    background: var(--white); padding: 40px;
+    border-radius: 14px;
+    border-top: 5px solid var(--yellow);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+  }
+  .hours-card h3 { font-size: 1.5rem; margin-bottom: 24px; }
+  .hours-list { list-style: none; }
+  .hours-list li {
+    display: flex; justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px dashed #e5e5e5;
+    font-size: 0.97rem;
+  }
+  .hours-list li:last-child { border-bottom: none; }
+  .hours-list .day { font-weight: 600; }
+  .hours-list .closed { color: #c44; font-weight: 600; }
+  .map-wrap {
+    position: relative; border-radius: 14px; overflow: hidden;
+    aspect-ratio: 4/3;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+  }
+  .map-wrap iframe { width: 100%; height: 100%; border: 0; }
+
+  /* CONTACT */
+  .contact-wrap {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 50px;
+  }
+  .contact-card {
+    background: var(--charcoal); color: var(--white);
+    padding: 50px 44px; border-radius: 16px;
+    position: relative; overflow: hidden;
+  }
+  .contact-card::before {
+    content: ''; position: absolute; top: -50px; right: -50px;
+    width: 220px; height: 220px;
+    background: var(--yellow); border-radius: 50%;
+    opacity: 0.1;
+  }
+  .contact-card h3 { color: var(--white); font-size: 1.6rem; margin-bottom: 14px; }
+  .contact-card p { color: #ccc; margin-bottom: 28px; }
+  .call-btn {
+    display: flex; align-items: center; gap: 16px;
+    background: var(--yellow); color: var(--charcoal) !important;
+    padding: 22px 28px; border-radius: 12px;
+    font-weight: 700; margin-bottom: 22px;
+    transition: transform 0.25s;
+    position: relative; z-index: 2;
+  }
+  .call-btn:hover { transform: translateY(-3px); }
+  .call-btn .num-big {
+    font-family: 'Raleway', sans-serif; font-weight: 900;
+    font-size: 1.5rem; line-height: 1;
+  }
+  .call-btn .small { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; }
+  .call-btn i { font-size: 1.7rem; }
+  .contact-info { position: relative; z-index: 2; }
+  .contact-info p {
+    display: flex; gap: 14px; align-items: flex-start;
+    color: #d6d6da; margin-bottom: 14px; font-size: 0.95rem;
+  }
+  .contact-info i { color: var(--yellow); margin-top: 4px; }
+
+  form { display: grid; gap: 14px; }
+  form input, form textarea {
+    padding: 14px 16px;
+    border: 1px solid #ddd; border-radius: 8px;
+    font-family: inherit; font-size: 1rem;
+    background: var(--white);
+    transition: border-color 0.2s;
+  }
+  form input:focus, form textarea:focus {
+    outline: none; border-color: var(--yellow);
+    box-shadow: 0 0 0 3px rgba(255,214,10,0.2);
+  }
+  form textarea { min-height: 130px; resize: vertical; }
+  form button { justify-self: start; }
+
+  /* FOOTER */
+  footer {
+    background: #0F0F12; color: #aaa;
+    padding: 70px 0 30px;
+  }
+  .foot-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px;
+    margin-bottom: 50px;
+  }
+  footer h4 {
+    color: var(--white); margin-bottom: 20px;
+    font-size: 1rem; text-transform: uppercase; letter-spacing: 0.1em;
+  }
+  footer p { font-size: 0.9rem; margin-bottom: 12px; }
+  footer ul { list-style: none; }
+  footer ul li { margin-bottom: 10px; }
+  footer ul a { font-size: 0.9rem; transition: color 0.2s; }
+  footer ul a:hover { color: var(--yellow); }
+  .foot-bottom {
+    padding-top: 28px; border-top: 1px solid #2a2a30;
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+    font-size: 0.85rem;
+  }
+
+  /* MOBILE */
+  @media (max-width: 900px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .test-grid { grid-template-columns: 1fr; }
+    .process-grid { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+    .process-grid::before { display: none; }
+    .foot-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 768px) {
+    .nav-links {
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: var(--charcoal);
+      flex-direction: column; gap: 0;
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.35s ease;
+      border-bottom: 3px solid var(--yellow);
+    }
+    .nav-links.open { max-height: 500px; }
+    .nav-links li { width: 100%; border-top: 1px solid #2a2a30; }
+    .nav-links a {
+      display: block; padding: 18px 28px;
+      width: 100%;
+    }
+    .nav-cta { background: var(--yellow); color: var(--charcoal) !important; }
+    .hamburger { display: block; }
+    section { padding: 70px 0; }
+    .hero { padding: 60px 0 80px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .hero-visual { height: 320px; max-width: 360px; margin: 0 auto; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .why-grid { grid-template-columns: 1fr; }
+    .loc-grid { grid-template-columns: 1fr; gap: 30px; }
+    .contact-wrap { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    .container { padding: 0 18px; }
+    .services-grid { grid-template-columns: 1fr; }
+    .process-grid { grid-template-columns: 1fr; }
+    .foot-grid { grid-template-columns: 1fr; }
+    .hero-card.c1 { left: 0; min-width: 200px; }
+    .hero-card.c2 { right: 0; min-width: 180px; }
+    .hero-card.c3 { left: 20%; }
+    .why-item { flex-direction: column; gap: 16px; }
+    .stat-card .stat-num { font-size: 2.4rem; }
+    .contact-card { padding: 36px 28px; }
+    .hours-card { padding: 30px 24px; }
+    .btn-row { width: 100%; }
+    .btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark"><i class="fa-solid fa-bolt"></i></span>
+      Switched <span>Electrical</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="nav-cta">Book Your Sparky</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="hero-tag"><i class="fa-solid fa-location-dot"></i> Mount Clear · Servicing Regional Victoria</span>
+      <h1>Ballarat's Go-To Sparkies for Work That's <em>Done Right the First Time</em></h1>
+      <p class="lede">Based in Mount Clear and trusted across Ballarat and regional Victoria for over 30 years, Switched Electrical Contractor handles everything from a dodgy powerpoint to full commercial fit-outs.</p>
+      <div class="btn-row">
+        <a href="tel:0437996097" class="btn btn-primary"><i class="fa-solid fa-bolt"></i> Book Your Sparky</a>
+        <a href="#contact" class="btn btn-outline">Get a Free Quote <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-card c1">
+        <i class="fa-solid fa-shield-halved ico"></i>
+        <div class="num">100%</div>
+        <div class="lbl">Licensed & Insured</div>
+      </div>
+      <div class="hero-card c3">
+        <i class="fa-solid fa-clock ico"></i>
+        <div class="num">On Time</div>
+        <div class="lbl">Every Job</div>
+      </div>
+      <div class="hero-card c2">
+        <div class="num">30+</div>
+        <div class="lbl">Years Local</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="eyebrow">About Us</span>
+        <h2>Three Decades on the Tools in Ballarat</h2>
+        <p>Lachy, Pat and the team have been wiring homes, sheds, businesses and renovations across Ballarat since long before smart switches were a thing. We're the sparkies who actually turn up when we say we will, clean up after ourselves, and stand behind our work long after the invoice is paid.</p>
+        <p>Our customers tell us we're a bit of a change from the normal tradie experience — courteous, tidy and genuinely interested in getting it right. Whether it's a new build out at Lucas or rewiring a weatherboard in Sebastopol, we treat every job like it's going in our own home.</p>
+      </div>
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-num">30+</div>
+          <div class="stat-label">Years in the Trade</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">1000+</div>
+          <div class="stat-label">Local Jobs Completed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Licensed & Insured</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section-tint" id="services">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">What We Do</span>
+      <h2>Electrical Services for Every Job, Big or Small</h2>
+      <p>From a single powerpoint to a full commercial fit-out, the same trusted team handles it all.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+        <h3>New Homes & Renovations</h3>
+        <p>Full electrical fit-outs for new builds, extensions and renos across Ballarat and surrounds. We work closely with builders and homeowners to get cabling, lighting and switchboards spot-on from the start.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <h3>Rewiring & Switchboard Upgrades</h3>
+        <p>Older Ballarat homes often run on tired wiring and outdated fuse boxes that struggle with modern appliances. We bring the lot up to current Australian Standards with safety switches, RCDs and tidy, future-proof switchboards.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-plug"></i></div>
+        <h3>Air Conditioning & Appliance Installation</h3>
+        <p>Split systems, ducted units, ovens, cooktops, hot water — if it needs power, we'll connect it properly. Reliable installs that won't trip the board halfway through a Ballarat winter.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-lightbulb"></i></div>
+        <h3>Lighting Design & Installation</h3>
+        <p>LED downlights, pendant feature lighting, outdoor and security lighting tailored to how you actually live in your space. We help you plan it before the plaster goes up so you're not compromising later.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+        <h3>Commercial Fit-Outs & Maintenance</h3>
+        <p>Office fit-outs, retail spaces, factories and ongoing maintenance for businesses across the region. We work around your trading hours so we're not the reason your doors stay shut.</p>
+      </div>
+      <div class="service-card" style="background: var(--charcoal); color: var(--white); border-color: var(--charcoal);">
+        <div class="service-icon" style="background: var(--yellow); color: var(--charcoal);"><i class="fa-solid fa-phone"></i></div>
+        <h3 style="color: var(--white);">Need Something Specific?</h3>
+        <p style="color: #c8c8cc;">Don't see your job listed? Give us a bell on 0437 996 097 — chances are we've done it before.</p>
+        <a href="tel:0437996097" class="btn btn-primary" style="margin-top:18px;">Call Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>The Reasons Locals Keep Calling Us Back</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="why-icon"><i class="fa-solid fa-clock"></i></div>
+        <div>
+          <h3>We Actually Turn Up On Time</h3>
+          <p>When we book you in for 9am, we're there at 9am — not after lunch with no phone call. It's the bare minimum, but our customers tell us it's rarer than it should be.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon"><i class="fa-solid fa-award"></i></div>
+        <div>
+          <h3>30+ Years Local Experience</h3>
+          <p>We've seen every type of wiring, switchboard and quirky old fuse setup that Ballarat homes can throw at us. That experience means fewer surprises and faster solutions on your job.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <div>
+          <h3>Domestic to Commercial — One Team</h3>
+          <p>From a single powerpoint to a full commercial fit-out, you deal with the same trusted crew. No subbies you've never met turning up at your door.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon"><i class="fa-solid fa-handshake"></i></div>
+        <div>
+          <h3>Proper After-Sales Service</h3>
+          <p>If something's not right after we leave, we come back and sort it — no debate. That's why our clients keep calling us back for every job.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section-light" id="process">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">How It Works</span>
+      <h2>Simple, Honest, From First Call to Final Sign-Off</h2>
+    </div>
+    <div class="process-wrap">
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="step-num">1</div>
+          <h3>Give Us a Bell</h3>
+          <p>Call or message us with what you need done — no job too small, no question too silly.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">2</div>
+          <h3>On-Site Quote</h3>
+          <p>We come out, take a proper look, and give you a clear, honest quote with no hidden extras.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">3</div>
+          <h3>We Get to Work</h3>
+          <p>Our licensed team arrives on time, works tidily, and keeps you in the loop from start to finish.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">4</div>
+          <h3>Tested, Signed Off & Backed Up</h3>
+          <p>Every job is fully tested, compliant with Australian Standards, and supported by our after-sales service.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Reviews</span>
+      <h2>What Ballarat Locals Are Saying</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="quote-mark">"</div>
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p>Best electrical services in Ballarat. Reliable, prompt and has high attention to detail. Highly recommend to anyone needing any electrical work done. Thank you!</p>
+        <div class="name">— Jemma Harris</div>
+      </div>
+      <div class="test-card">
+        <div class="quote-mark">"</div>
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p>Great company. We use them for all our electrical work. Friendly, competent tradies. Excellent after sales service. Thanks Lachy and Pat for your work.</p>
+        <div class="name">— John Wallis</div>
+      </div>
+      <div class="test-card">
+        <div class="quote-mark">"</div>
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p>What a change for the normal tradie! Arrived on time, courteous, polite and professional. Got the job done, nothing too much trouble.</p>
+        <div class="name">— Marina Veal</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-tint" id="faq">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">FAQ</span>
+      <h2>Quick Answers to Common Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q"><span>Are you licensed and insured to work across Victoria?</span><span class="ic"><i class="fa-solid fa-plus"></i></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Absolutely. We're fully licensed electrical contractors and carry full public liability insurance. Every job we complete is signed off with a Certificate of Electrical Safety as required under Victorian regulations.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Do you service areas outside of Ballarat?</span><span class="ic"><i class="fa-solid fa-plus"></i></span></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes — we regularly work right across regional Victoria, including Buninyong, Creswick, Daylesford, Bacchus Marsh and beyond. Give us a call with your address and we'll let you know straight up.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>Can you handle both small repairs and full new-build wiring?</span><span class="ic"><i class="fa-solid fa-plus"></i></span></button>
+        <div class="faq-a"><div class="faq-a-inner">We do the lot. One day we might be replacing a faulty powerpoint in Mount Clear, the next we're wiring a brand new home in Lucas or fitting out a commercial premises in town. Same team, same standard.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How quickly can you come out for urgent electrical issues?</span><span class="ic"><i class="fa-solid fa-plus"></i></span></button>
+        <div class="faq-a"><div class="faq-a-inner">We do our best to get to genuine urgent jobs the same day, especially anything involving safety like sparking outlets or dead power. Give us a ring on 0437 996 097 and we'll let you know honestly when we can be there.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS / LOCATION -->
+<section id="location">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Hours & Location</span>
+      <h2>Find Us in Mount Clear</h2>
+    </div>
+    <div class="loc-grid">
+      <div class="hours-card">
+        <h3><i class="fa-solid fa-clock" style="color: var(--yellow); margin-right: 8px;"></i> Trading Hours</h3>
+        <ul class="hours-list">
+          <li><span class="day">Monday</span><span>8:00 AM – 4:30 PM</span></li>
+          <li><span class="day">Tuesday</span><span>8:00 AM – 4:30 PM</span></li>
+          <li><span class="day">Wednesday</span><span>8:00 AM – 4:30 PM</span></li>
+          <li><span class="day">Thursday</span><span>8:00 AM – 4:30 PM</span></li>
+          <li><span class="day">Friday</span><span>8:00 AM – 2:30 PM</span></li>
+          <li><span class="day">Saturday</span><span class="closed">Closed</span></li>
+          <li><span class="day">Sunday</span><span class="closed">Closed</span></li>
+        </ul>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=1137+Geelong+Rd,+Mount+Clear+VIC+3350&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Switched Electrical Contractor Location"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section-light" id="contact">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Get in Touch</span>
+      <h2>Ready to Book Your Sparky?</h2>
+      <p>Give us a bell or send a quick message — we'll get back to you fast.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-card">
+        <h3>Talk to a Sparky Today</h3>
+        <p>The fastest way to get sorted is to give us a quick ring. We answer when we can — and call back when we can't.</p>
+        <a href="tel:0437996097" class="call-btn">
+          <i class="fa-solid fa-phone-volume"></i>
+          <div>
+            <div class="small">Call us now</div>
+            <div class="num-big">0437 996 097</div>
+          </div>
+        </a>
+        <div class="contact-info">
+          <p><i class="fa-solid fa-location-dot"></i> 1137 Geelong Rd, Mount Clear VIC 3350, Australia</p>
+          <p><i class="fa-solid fa-envelope"></i> Send us a message and we'll be in touch the same day.</p>
+          <p><i class="fa-solid fa-circle-check"></i> Fully licensed & insured electrical contractors.</p>
+        </div>
+      </div>
+      <form action="mailto:info@switchedelectrical.com.au" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Email address" required>
+        <input type="tel" name="phone" placeholder="Phone number">
+        <textarea name="message" placeholder="Tell us a bit about the job..." required></textarea>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo" style="margin-bottom: 18px;">
+          <span class="logo-mark"><i class="fa-solid fa-bolt"></i></span>
+          Switched <span style="color: var(--yellow);">Electrical</span>
+        </a>
+        <p style="margin-top: 18px;">Ballarat's trusted electrical contractors for over 30 years. Domestic, commercial and industrial — all done right the first time.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">New Homes</a></li>
+          <li><a href="#services">Rewiring</a></li>
+          <li><a href="#services">Lighting</a></li>
+          <li><a href="#services">Commercial</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-phone" style="color: var(--yellow); margin-right: 8px;"></i> 0437 996 097</p>
+        <p><i class="fa-solid fa-location-dot" style="color: var(--yellow); margin-right: 8px;"></i> 1137 Geelong Rd, Mount Clear VIC 3350</p>
+        <p><i class="fa-solid fa-clock" style="color: var(--yellow); margin-right: 8px;"></i> Mon–Thu 8am–4:30pm · Fri 8am–2:30pm</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Switched Electrical Contractor. All rights reserved.</span>
+      <span>Licensed Electrical Contractors · Ballarat, Victoria</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    const icon = hamburger.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-xmark');
+  });
+  document.querySelectorAll('#navLinks a').forEach(a => {
+    a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      const icon = hamburger.querySelector('i');
+      icon.classList.add('fa-bars');
+      icon.classList.remove('fa-xmark');
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+</body>
+</html>
